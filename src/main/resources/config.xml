@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+		https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="person" class="com.jsp.Person" init-method="m1" destroy-method="m2">
+
+    </bean>
+
+<!--    <bean id="person" class="com.jsp.Person">-->
+<!--        <property name="name" value="Prince"/>-->
+<!--        <property name="contact" value="98273883"/>-->
+<!--    </bean>-->
+<!--    <bean id="person1" class="com.jsp.Person">-->
+<!--        <property name="name" value="Riya"/>-->
+<!--        <property name="contact" value="982794943"/>-->
+<!--    </bean>-->
+
+
+
+
+    <!-- more bean definitions go here -->
+
+</beans>
